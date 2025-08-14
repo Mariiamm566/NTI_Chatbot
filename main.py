@@ -28,7 +28,7 @@ class ChatResponse(BaseModel):
 async def chat_with_gemini(request: ChatRequest):
 
     prompt_template = ChatPromptTemplate.from_template(
-        "You are a friendly assistant. {context} Question: {question}"
+        "You are a chatbot. {context} Question: {question}"
     )
 
 
